@@ -18,6 +18,7 @@ import imgFieldHelp from "../assets/IMG_7453.jpeg"; // شخصين من الفر�
 import imgHeadphones from "../assets/IMG_7504.jpeg"; // سماعات وأغنية تشتغل على اللابتوب
 import imgDeskLaptop from "../assets/IMG_7417.jpeg"; // مكتب وعليه لابتوب وآيباد
 import imgBannerQr from "../assets/IMG_7535.jpeg"; // بانر فيه QR في المكتب
+import imgEidBreakfast from "../assets/IMG_7776.JPG"; // فطور العيد — أكل مرصوص ("انجازات لمى")
 
 // — صور جاهزة للاستخدام (لسا غير مربوطة) —
 import imgFloorLaptops from "../assets/IMG_7507.JPG"; // لابتوبات على الأرض — بروفات ورشات المراقبين
@@ -25,7 +26,6 @@ import imgDashboardDesk from "../assets/IMG_7516.jpeg"; // مكتب وشاشة �
 import imgLegoBunny from "../assets/IMG_7714.jpeg"; // مجسم ليقو وردي قدام اللابتوب
 import imgOpsScreen from "../assets/IMG_7760.JPG"; // المنصة (operations) على شاشة كبيرة + لابتوب
 import imgRadioTerminal from "../assets/IMG_7764.jpeg"; // جهاز اتصال PoC قدام تيرمنال بناء
-import imgEidBreakfast from "../assets/IMG_7776.JPG"; // فطور العيد — أكل مرصوص ("انجازات لمى")
 import imgFarewellCake from "../assets/IMG_7792.JPG"; // كيكة وداع "باي باي"
 import imgPraiseMsg from "../assets/IMG_7799.PNG"; // رسالة عبدالمجيد بكر مادحة للتطبيق
 import imgThanksChocolate from "../assets/IMG_7845.jpeg"; // شوكولاتة وبطاقات شكر
@@ -258,12 +258,14 @@ export const stream: StreamItem[] = [
   {
     kind: "photo",
     scene: "sunset",
+    src: shot4,
     caption: "فطور يوم عرفة",
     text: "كانت اكثر وجبة متواضعه اكلتها على الارض مع قهوة عبير ، بس كانت امتع وجبة كمان",
   },
   {
     kind: "photo",
     scene: "sunset",
+    src:imgEidBreakfast,
     caption: "فطور العيد",
     text: "لمى اول مره تشتري نواشف اعتقد انه هذي احد انجازاتها اللي تتسجل فالتاريخ، اعتقد وقتها قعدت ١٠ دقايق تصور الفطور من الفخر",
   },
@@ -311,8 +313,8 @@ export const pulse = [
 ];
 
 export const voices = [
-  { quote: "كنا نشتغل تحت الضغط ونضحك بنفس الوقت", who: "مطوّر تطبيقات" },
-  { quote: "أصعب موسم… لكنه الأقرب لنا", who: "فريق العمليات" },
-  { quote: "ما حسّينا بالتعب إلا بعد النهاية", who: "مهندس باك إند" },
-  { quote: "أجمل شعور… إنك تشوف كودك يخدم ضيوف الرحمن", who: "موبايل ديفلوبر" },
+  // { quote: "كنا نشتغل تحت الضغط ونضحك بنفس الوقت", who: "مطوّر تطبيقات" },
+  // { quote: "أصعب موسم… لكنه الأقرب لنا", who: "فريق العمليات" },
+  // { quote: "ما حسّينا بالتعب إلا بعد النهاية", who: "مهندس باك إند" },
+  // { quote: "أجمل شعور… إنك تشوف كودك يخدم ضيوف الرحمن", who: "موبايل ديفلوبر" },
 ];

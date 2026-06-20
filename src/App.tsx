@@ -22,7 +22,7 @@ export default function App() {
       <Closing />
 
       <footer className="relative z-10 py-10 text-center text-xs font-light text-mist-400/40">
-        صُنع بكل حب — الفريق التقني والعمليات · موسم حج ١٤٤٧هـ
+        صُنع بكل حب — شيماء الرفاعي · موسم حج ١٤٤٧هـ
       </footer>
     </main>
   )
